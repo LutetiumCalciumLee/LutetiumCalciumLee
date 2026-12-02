@@ -96,10 +96,10 @@ Participated in the following competitions and programs in Korea.
 
 | Year | Competition / Program | Project / Topic |
 |------|-----------------------|-----------------|
-| 2025 | Hanium Dream-Up | AI-Powered Automatic Diary App with Emotion Analysis |
+| 2025 | Hanium Dream-Up | [AI-Powered Automatic Diary App with Emotion Analysis](https://github.com/LutetiumCalciumLee/AI-Powered_Automatic_Diary_App_with_Emotion_Analysis) |
+| 2025 | Mirae Naeil Work Experience Program | [AI-Powered Automatic Diary App with Emotion Analysis](https://github.com/LutetiumCalciumLee/AI-Powered_Automatic_Diary_App_with_Emotion_Analysis) | 
 | 2025 | Yongsan-gu Public Data Utilization & Smart City Idea Contest | Proposal for Additional Pet Waste Bag Dispenser Locations Using CCTV Video Analysis |
 | 2025 | Creating Incheon's Future with AI Contest | AI-Generated Video Depicting Changes Around Incheon Port |
-| 2025 | Mirae Naeil Work Experience Program | AI-Powered Automatic Diary App with Emotion Analysis |  
 
 
 ## Contact
@@ -204,10 +204,10 @@ Participated in the following competitions and programs in Korea.
 
 | 연도 | 활동 | 참여 내용 |
 |------|------|-----------|
-| 2025 | 한이음 드림업 | 감정분석 기반 AI 자동일기 앱 |
+| 2025 | 한이음 드림업 | [감정분석 기반 AI 자동일기 앱](https://github.com/LutetiumCalciumLee/AI-Powered_Automatic_Diary_App_with_Emotion_Analysis) |
+| 2025 | 미래내일 일경험 | [감정분석 기반 AI 자동일기 앱](https://github.com/LutetiumCalciumLee/AI-Powered_Automatic_Diary_App_with_Emotion_Analysis) |  
 | 2025 | 용산구 공공데이터 활용 스마트도시 아이디어 공모전 | 반려동물 CCTV 영상 분석을 통한 배변봉투함 추가 설치 구역 선정 아이디어 |
 | 2025 | AI로 만드는 인천 미래 공모전 | 인천항 부두 주변의 변화를 표현한 AI 영상 제작 |
-| 2025 | 미래내일 일경험 | 감정분석 기반 AI 자동일기 앱 |  
 
 
 ## 연락처
