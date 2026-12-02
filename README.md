@@ -3,7 +3,7 @@
 </div>
 
 <details>
-<summary>ENG (English Version)</summary>
+<summary><b>ENG</b> (English Version)</summary>
 
 # Introduction
 
@@ -115,7 +115,7 @@ Participated in the following competitions and programs in Korea.
 </details>
 
 <details open>
-<summary>KOR (한국어 버전)</summary>
+<summary><b>KOR</b> (한국어 버전)</summary>
 
 # 소개
 
