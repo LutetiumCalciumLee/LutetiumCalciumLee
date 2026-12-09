@@ -133,6 +133,7 @@ Participated in the following competitions and programs in Korea.
   <a href="mailto:2501340038lee@gmail.com">
     <img src="https://img.shields.io/badge/Email-2501340038lee%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" />
   </a>
+  <br>
   <a href="https://www.linkedin.com/in/lutetiumcalcium">
     <img src="https://img.shields.io/badge/LinkedIn-lutetiumcalcium-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
@@ -269,6 +270,7 @@ Participated in the following competitions and programs in Korea.
   <a href="mailto:2501340038lee@gmail.com">
     <img src="https://img.shields.io/badge/Email-2501340038lee%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" />
   </a>
+  <br>
   <a href="https://www.linkedin.com/in/lutetiumcalcium">
     <img src="https://img.shields.io/badge/LinkedIn-lutetiumcalcium-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
