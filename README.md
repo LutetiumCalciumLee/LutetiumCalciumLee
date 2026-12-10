@@ -117,7 +117,10 @@ Participated in the following competitions and programs in Korea.
     <tr>
       <td>2025</td>
       <td>Yongsan-gu Public Data Utilization & Smart City Idea Contest</td>
-      <td>Proposal for Additional Pet Waste Bag Dispenser Locations Using CCTV Video Analysis</td>
+      <td>
+<a href="https://github.com/LutetiumCalciumLee/Yongsan-gu_Public_Data_Utilization_and_Smart_City_Idea_Contest">Proposal for Additional Pet Waste Bag Dispenser Locations Using CCTV Video Analysis
+</a>
+</td>
     </tr>
     <tr>
       <td>2025</td>
@@ -253,7 +256,10 @@ Participated in the following competitions and programs in Korea.
     <tr>
       <td>2025</td>
       <td>용산구 공공데이터 활용 스마트도시 아이디어 공모전</td>
-      <td>반려동물 CCTV 영상 분석을 통한 배변봉투함 추가 설치 구역 선정 아이디어</td>
+      <td>
+    <a href="https://github.com/LutetiumCalciumLee/Yongsan-gu_Public_Data_Utilization_and_Smart_City_Idea_Contest">반려동물 CCTV 영상 분석을 통한 배변봉투함 추가 설치 구역 선정 아이디어
+    </a>
+    </td>
     </tr>
     <tr>
       <td>2025</td>
