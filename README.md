@@ -12,10 +12,10 @@ I completed the Korea Polytechnics **AI Software** High-Tech Program in 2025.
 This GitHub contains the study materials and projects I worked on during the program,  
 as well as the personal studies and projects I have continued to pursue since then.
 
-## Certification
+## Certifications
 
+- Industrial Engineer Information Processing, Obtained in Korea, December 2026
 - [ADsP (Advanced Data Analytics Semi-Professional)](https://github.com/LutetiumCalciumLee/ADsP_Study_Notes), Obtained in Korea, June 2026
-
 
 ## Study & Skills
 
@@ -75,6 +75,7 @@ as well as the personal studies and projects I have continued to pursue since th
 
 <p>
   <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" />
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=000000" />
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
   <img src="https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
@@ -83,16 +84,24 @@ as well as the personal studies and projects I have continued to pursue since th
 
 ## Projects
 
+
 ### Computer Vision Projects
+
 - [Hemiplegia Rehabilitation Using AI-Based Pose Estimation](https://github.com/LutetiumCalciumLee/Hemiplegia_Rehabilitation_Using_AI-Based_Pose_Estimation_Project)
 
 ### Web Scraping & React Web App
+
 - [KBO Favorite Team Weekly Jersey Number Lotto](https://github.com/LutetiumCalciumLee/My_favorite_KBO_team_Lotto_Project)
+
+### Python & Database Applications
+
+- [Locker Assignment Kiosk](https://github.com/LutetiumCalciumLee/Locker_Assignment_Kiosk)
 
 
 ## Competitions & Activities
 
 Participated in the following competitions and programs in Korea.
+
 <table>
   <thead>
     <tr>
@@ -106,9 +115,10 @@ Participated in the following competitions and programs in Korea.
       <td>2025</td>
       <td>Hanium Dream-Up</td>
       <td rowspan="2">
-  <a href="https://github.com/LutetiumCalciumLee/AI-Powered_Automatic_Diary_App_with_Emotion_Analysis">
-    AI-Powered Automatic Diary App with Emotion Analysis  </a>
-</td>
+        <a href="https://github.com/LutetiumCalciumLee/AI-Powered_Automatic_Diary_App_with_Emotion_Analysis">
+          AI-Powered Automatic Diary App with Emotion Analysis
+        </a>
+      </td>
     </tr>
     <tr>
       <td>2025</td>
@@ -118,9 +128,10 @@ Participated in the following competitions and programs in Korea.
       <td>2025</td>
       <td>Yongsan-gu Public Data Utilization & Smart City Idea Contest</td>
       <td>
-<a href="https://github.com/LutetiumCalciumLee/Yongsan-gu_Public_Data_Utilization_and_Smart_City_Idea_Contest">Proposal for Additional Pet Waste Bag Dispenser Locations Using CCTV Video Analysis
-</a>
-</td>
+        <a href="https://github.com/LutetiumCalciumLee/Yongsan-gu_Public_Data_Utilization_and_Smart_City_Idea_Contest">
+          Proposal for Additional Pet Waste Bag Dispenser Locations Using CCTV Video Analysis
+        </a>
+      </td>
     </tr>
     <tr>
       <td>2025</td>
@@ -141,6 +152,7 @@ Participated in the following competitions and programs in Korea.
     <img src="https://img.shields.io/badge/LinkedIn-lutetiumcalcium-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
 </p>
+
 </details>
 
 <details open>
@@ -149,12 +161,13 @@ Participated in the following competitions and programs in Korea.
 # 소개
 
 안녕하세요.  
-2025년 한국폴리텍대학 **인공지능소프트웨어과** 하이테크 과정을 수료한 **이재혁** 입니다.  
+2025년 한국폴리텍대학 **인공지능소프트웨어과** 하이테크 과정을 수료한 **이재혁**입니다.  
 이 GitHub에는 하이테크 과정 당시 학습한 내용과 프로젝트를 시작으로  
 이후 꾸준히 진행해 온 개인 학습과 프로젝트를 정리하고 있습니다.
 
 ## 자격증
 
+- 정보처리산업기사, 2026년 12월 취득
 - [ADsP (데이터분석 준전문가)](https://github.com/LutetiumCalciumLee/ADsP_Study_Notes), 2026년 6월 취득
 
 ## 학습 및 기술
@@ -215,6 +228,7 @@ Participated in the following competitions and programs in Korea.
 
 <p>
   <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" />
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=000000" />
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
   <img src="https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
@@ -224,10 +238,16 @@ Participated in the following competitions and programs in Korea.
 ## 프로젝트
 
 ### 컴퓨터 비전 프로젝트
+
 - [편마비 환자 재활 운동을 위한 AI 기반 Pose Estimation](https://github.com/LutetiumCalciumLee/Hemiplegia_Rehabilitation_Using_AI-Based_Pose_Estimation_Project)
 
 ### 웹 스크래핑 기반 React 웹 애플리케이션
+
 - [KBO 리그 응원팀 주간 등번호 로또](https://github.com/LutetiumCalciumLee/My_favorite_KBO_team_Lotto_Project)
+
+### Python 및 데이터베이스 활용 프로젝트
+
+- [체육센터 라커 자동 배정 키오스크](https://github.com/LutetiumCalciumLee/Locker_Assignment_Kiosk)
 
 ## 대회 및 대외활동
 
@@ -244,10 +264,10 @@ Participated in the following competitions and programs in Korea.
       <td>2025</td>
       <td>한이음 드림업</td>
       <td rowspan="2">
-  <a href="https://github.com/LutetiumCalciumLee/AI-Powered_Automatic_Diary_App_with_Emotion_Analysis">
-    감정분석 기반 AI 자동일기 앱
-  </a>
-</td>
+        <a href="https://github.com/LutetiumCalciumLee/AI-Powered_Automatic_Diary_App_with_Emotion_Analysis">
+          감정분석 기반 AI 자동일기 앱
+        </a>
+      </td>
     </tr>
     <tr>
       <td>2025</td>
@@ -257,9 +277,10 @@ Participated in the following competitions and programs in Korea.
       <td>2025</td>
       <td>용산구 공공데이터 활용 스마트도시 아이디어 공모전</td>
       <td>
-    <a href="https://github.com/LutetiumCalciumLee/Yongsan-gu_Public_Data_Utilization_and_Smart_City_Idea_Contest">반려동물 CCTV 영상 분석을 통한 배변봉투함 추가 설치 구역 선정 아이디어
-    </a>
-    </td>
+        <a href="https://github.com/LutetiumCalciumLee/Yongsan-gu_Public_Data_Utilization_and_Smart_City_Idea_Contest">
+          반려동물 CCTV 영상 분석을 통한 배변봉투함 추가 설치 구역 선정 아이디어
+        </a>
+      </td>
     </tr>
     <tr>
       <td>2025</td>
@@ -268,7 +289,6 @@ Participated in the following competitions and programs in Korea.
     </tr>
   </tbody>
 </table>
-
 
 ## 연락처
 
