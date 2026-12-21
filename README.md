@@ -6,7 +6,7 @@
   <a href="https://githubcard.com/LutetiumCalciumLee/card?utm_source=github&utm_medium=readme">
     <img src="https://githubcard.com/LutetiumCalciumLee.svg?d=Q2br-8iRXxMB"
          alt="LutetiumCalciumLee's GitHubCard"
-         width="85%" />
+         width="100%" />
   </a>
 </div>
 
