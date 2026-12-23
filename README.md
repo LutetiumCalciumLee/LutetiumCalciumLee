@@ -2,15 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=random&height=240&text=Lee%20Jae%20Hyuk%27s%20GitHub&animation=twinkling&fontColor=ffffff&fontSize=50" />
 </div>
 
-<div align="center">
-  <a href="https://githubcard.com/LutetiumCalciumLee/card?utm_source=github&utm_medium=readme">
-    <img src="https://githubcard.com/LutetiumCalciumLee.svg?d=Q2br-8iRXxMB"
-         alt="LutetiumCalciumLee's GitHubCard"
-         width="100%" />
-  </a>
-</div>
-
-<br>
 
 <details>
 <summary><b>ENG</b> (English Version)</summary>
@@ -313,3 +304,11 @@ Participated in the following competitions and programs in Korea.
 </p>
 
 </details>
+<div align="center">
+  <a href="https://githubcard.com/LutetiumCalciumLee/card?utm_source=github&utm_medium=readme">
+    <img src="https://githubcard.com/LutetiumCalciumLee.svg?d=Q2br-8iRXxMB"
+         alt="LutetiumCalciumLee's GitHubCard"
+         width="100%" />
+  </a>
+</div>
+<br>
