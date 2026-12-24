@@ -45,6 +45,7 @@ as well as the personal studies and projects I have continued to pursue since th
 - [AI Fundamentals](https://github.com/LutetiumCalciumLee/Studying_AI_Introduction)
 - [AI Model Training](https://github.com/LutetiumCalciumLee/Studying_AI_Model_Training)
 - [Keras](https://github.com/LutetiumCalciumLee/Studying_Keras)
+  - [Rock Paper Scissors CNN Classification](https://github.com/LutetiumCalciumLee/Studying_Keras/tree/Rock_Paper_Scissors_CNN_Classification)
 - [Computer Vision](https://github.com/LutetiumCalciumLee/Studying_Computer_Vision)
 
 ### Web Data Collection & Automation
@@ -198,6 +199,7 @@ Participated in the following competitions and programs in Korea.
 - [인공지능 기초](https://github.com/LutetiumCalciumLee/Studying_AI_Introduction)
 - [AI 모델 학습](https://github.com/LutetiumCalciumLee/Studying_AI_Model_Training)
 - [Keras](https://github.com/LutetiumCalciumLee/Studying_Keras)
+  - [가위바위보 CNN 이미지 분류](https://github.com/LutetiumCalciumLee/Studying_Keras/tree/Rock_Paper_Scissors_CNN_Classification)
 - [컴퓨터 비전](https://github.com/LutetiumCalciumLee/Studying_Computer_Vision)
 
 ### 웹 데이터 수집 및 자동화
