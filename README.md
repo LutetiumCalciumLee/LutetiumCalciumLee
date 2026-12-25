@@ -48,9 +48,11 @@ as well as the personal studies and projects I have continued to pursue since th
   - [Rock Paper Scissors CNN Classification](https://github.com/LutetiumCalciumLee/Studying_Keras/tree/Rock_Paper_Scissors_CNN_Classification)
 - [Computer Vision](https://github.com/LutetiumCalciumLee/Studying_Computer_Vision)
 
+
 ### Web Data Collection & Automation
 
 - [Web Scraping](https://github.com/LutetiumCalciumLee/Studying_Web_Scraping)
+  - [MLB Matchup Intelligence Dashboard](https://github.com/LutetiumCalciumLee/Web_scraping_MLB_Project)
 
 ## Tech Stack
 
@@ -202,9 +204,11 @@ Participated in the following competitions and programs in Korea.
   - [가위바위보 CNN 이미지 분류](https://github.com/LutetiumCalciumLee/Studying_Keras/tree/Rock_Paper_Scissors_CNN_Classification)
 - [컴퓨터 비전](https://github.com/LutetiumCalciumLee/Studying_Computer_Vision)
 
+
 ### 웹 데이터 수집 및 자동화
 
 - [웹 스크래핑](https://github.com/LutetiumCalciumLee/Studying_Web_Scraping)
+  - [MLB 매치업 인텔리전스 대시보드](https://github.com/LutetiumCalciumLee/Web_scraping_MLB_Project)
 
 ## 기술 스택
 
